@@ -1,4 +1,4 @@
-Français
+# Français
 Bienvenue le wiki de fvtt-token-action-hud-genesys
 
 le Hud pour le jeu génésys de Mezryss (et maintenant Assembling-Kings), 
@@ -9,7 +9,7 @@ La traduction est en cours, certain mot seront en français, tant que je ne pas 
 
 
 
-English:
+# English
 Welcome to the fvtt-token-action-hud-genesys wiki!
 
-
+translation will be made later.
