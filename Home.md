@@ -12,6 +12,16 @@ Vous avez :
 * la partie developpement
 
 utilisation : il suffit d'installer le token acton hud core et le projet (regarder dans release)
+en sélectionnant un token représentant un personnage (minion, rival et nemesys) vous obtenez un menu en haut à gauche, n'hésitez pas à la modifier (avec la clé, vous pouvez définir les grands entrée). Les entrées actuelles sont Personnage, inventaire, utilitaire
+
+#### Personnage
+a les attributs et les compétences. Les deux ouvrent le dialogue de jet de dés, c'est une imitation du formulaire du système (il n'y pas le statistique de réussite par exemple). Pour les attributs, à la différence du système, vous pouvez la possibilité de choisir de croiser deux attributs 
+vous pouvez changer à tout moment l'un ou l'autre des attributs ou de la compétence, cela recalcule les dés à lancer.
+vous obtenez le résultat du jet à l'identique de celui du jeu (format skill)
+
+### Inventaire
+vous avez une répartition entre les différents types d'inventaire : les armes, les armures, équipement, consommables, conteneurs
+seul les armes sont opérationnelles, elle lance le jet avec la compétence et l'attribut par défaut de la compétence, et retourne le résultat sous le format du jeu (format attaque)
 
 vous pouvez aussi utiliser les macro à travers l'appel de l'"api" que jai mis en place
 
@@ -32,5 +42,8 @@ ex : game.api.rollCmp(_token.actor.name,"Athlétisme")
 # English
 Welcome to the fvtt-token-action-hud-genesys wiki!
 
-
 translation will be made later.
+
+Select a charactere's token, you have a new menu at the top left of the foundry sceen. actualy, 3 entries : charactere, inventory, utilies
+for caractere entry menu, you have attributes (attribut x attribut, the same attribut is taken first) and skill. The both open a dialogue (imitation of the original dialogue)
+for the inventory menu, you have weapons
